@@ -28,8 +28,10 @@
 - Learning Git and GitHub workflows.
 - Building beginner-friendly projects.
 
+- 
+
 ## Connect With Me
 
-- **LinkedIn:** [Add your LinkedIn URL]
+- **LinkedIn:** https://www.linkedin.com/in/janvi-bohra-a06010431/
 - **Email:** janvibohraxx@gmail.com
 - **GitHub:** https://github.com/janvii0509
